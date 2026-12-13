@@ -89,7 +89,7 @@ export function LandingPage({
             className="flex items-center gap-2 text-[var(--fc-text)] hover:opacity-75 transition-opacity cursor-pointer"
           >
             <FicraftMark className="w-4 h-4" />
-            <span className="font-semibold tracking-tight text-[15px]">Ficraft</span>
+            <span className="font-semibold tracking-tight text-[15px]">MyWebHost</span>
           </button>
 
           <nav className="hidden md:flex items-center gap-6" aria-label="Primary navigation">
@@ -196,7 +196,7 @@ export function LandingPage({
           onClick={() => setShowReportModal(true)}
           className="text-xs text-[var(--fc-text-secondary)] hover:text-[var(--fc-text)] transition-colors cursor-pointer"
         >
-          Ficraft supports Edge Serverless, Full-Stack VPS Nodes, and Managed Storage in one workspace.{' '}
+          MyWebHost supports Edge Serverless, Full-Stack VPS Nodes, and Managed Storage in one workspace.{' '}
           <span className="text-[var(--fc-accent)] font-medium hover:underline">
             Overview &rsaquo;
           </span>
@@ -206,7 +206,7 @@ export function LandingPage({
       {/* Hero + Interactive Workspace Stage */}
       <section className="max-w-[1120px] mx-auto px-5 pt-16 pb-20 text-center">
         <div className="text-xs font-semibold uppercase tracking-[0.14em] text-[var(--fc-text-tertiary)] mb-3">
-          Ficraft Cloud Platform
+          MyWebHost Cloud Platform
         </div>
 
         <h1 className="text-4xl sm:text-6xl lg:text-[64px] font-semibold tracking-[-0.038em] leading-[1.05] max-w-3xl mx-auto">
@@ -252,13 +252,13 @@ export function LandingPage({
               <span className="w-3 h-3 rounded-full bg-[#febc2e]" />
               <span className="w-3 h-3 rounded-full bg-[#28c840]" />
               <span className="ml-3 text-xs font-medium text-[var(--fc-text-tertiary)]">
-                Ficraft Console
+                MyWebHost Console
               </span>
             </div>
 
             <div
               role="tablist"
-              aria-label="Ficraft modes"
+              aria-label="MyWebHost modes"
               className="inline-flex items-center p-0.5 rounded-lg bg-[var(--fc-border)]/60 gap-0.5"
             >
               {HERO_CAPABILITIES.map((cap, idx) => {
@@ -401,7 +401,7 @@ export function LandingPage({
               {
                 icon: Database,
                 title: 'Storage & Automatic Env Injection',
-                desc: 'Provision Prisma Postgres, Ficraft Blob, Global Config, or Redis and connect them to any project with automatic environment variable binding.',
+                desc: 'Provision Prisma Postgres, MyWebHost Blob, Global Config, or Redis and connect them to any project with automatic environment variable binding.',
                 cta: 'Manage Storage',
                 action: () => onNavigate('dashboard'),
               },
@@ -527,7 +527,7 @@ export function LandingPage({
             <div className="flex items-center gap-4 text-xs text-[var(--fc-text-tertiary)]">
               <span className="inline-flex items-center gap-2 text-[var(--fc-text)] font-medium">
                 <FicraftMark className="w-3.5 h-3.5" />
-                <span>© 2026 Ficraft</span>
+                <span>© 2026 MyWebHost</span>
               </span>
               <button
                 type="button"
@@ -576,7 +576,7 @@ export function LandingPage({
                 <X className="w-4 h-4" />
               </button>
             </div>
-            <h3 className="text-xl font-semibold">Ficraft: Full-Stack VPS + Edge</h3>
+            <h3 className="text-xl font-semibold">MyWebHost: Full-Stack VPS + Edge</h3>
             <p className="text-sm text-[var(--fc-text-secondary)] leading-relaxed">
               Manage Vite, Next.js, or persistent Node.js VPS runtimes alongside Storage stores, domains, environment secrets, and searchable build logs.
             </p>
@@ -606,7 +606,7 @@ export function LandingPage({
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between">
-              <h3 className="text-lg font-semibold">Ficraft Enterprise</h3>
+              <h3 className="text-lg font-semibold">MyWebHost Enterprise</h3>
               <button
                 type="button"
                 onClick={() => setShowSalesModal(false)}
@@ -642,7 +642,7 @@ export function LandingPage({
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between">
-              <h3 className="text-base font-semibold">Ficraft — Agent Manifest</h3>
+              <h3 className="text-base font-semibold">MyWebHost — Agent Manifest</h3>
               <button
                 type="button"
                 onClick={() => setShowAgentSpecModal(false)}
@@ -652,8 +652,8 @@ export function LandingPage({
               </button>
             </div>
             <pre className="p-4 rounded-2xl bg-[var(--fc-bg)] border border-[var(--fc-border)] text-xs font-mono text-[var(--fc-text-secondary)] overflow-x-auto leading-relaxed">
-{`platform: "Ficraft"
-cli: "npx ficraft@latest onboard"
+{`platform: "MyWebHost"
+cli: "npx mywebhost@latest onboard"
 applications: ${
   projects.length === 0
     ? '[]'

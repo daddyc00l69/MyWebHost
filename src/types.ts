@@ -7,7 +7,7 @@ export type ProjectWidgetType =
   | 'Firewall'
   | 'Analytics';
 
-export type FrameworkType = 'ficraft' | 'nextjs' | 'vite' | 'edge' | 'docs';
+export type FrameworkType = 'mywebhost' | 'nextjs' | 'vite' | 'edge' | 'docs';
 
 export type RuntimeMode = 'Edge Serverless' | 'VPS Full-Stack Node' | 'Static CDN';
 
@@ -77,7 +77,7 @@ export interface LogEntry {
 export interface StorageStore {
   id: string;
   name: string;
-  kind: 'Prisma Postgres' | 'Ficraft Blob' | 'Global Config' | 'Redis';
+  kind: 'Prisma Postgres' | 'MyWebHost Blob' | 'Global Config' | 'Redis';
   status: 'Available' | 'Syncing';
   region: string;
   size: string;

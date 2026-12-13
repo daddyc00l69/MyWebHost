@@ -184,7 +184,7 @@ export function ProjectWorkspaceView({
     if (!clean) return;
     const dom: DomainRecord = {
       id: `dom-${Date.now()}`,
-      domain: clean.includes('.') ? clean : `${clean}.ficraft.app`,
+      domain: clean.includes('.') ? clean : `${clean}.mywebhost.app`,
       env: newDomainEnv,
       verified: true,
       sslStatus: 'Active',
@@ -246,7 +246,7 @@ export function ProjectWorkspaceView({
   const handleAddContainerRepo = () => {
     const nextRepo = {
       id: `img-${Date.now()}`,
-      name: `registry.ficraft.app/${project.name}-worker`,
+      name: `registry.mywebhost.app/${project.name}-worker`,
       tag: 'v1.0.0',
       size: '94 MB',
       updatedAt: 'Just now',
@@ -476,7 +476,7 @@ export function ProjectWorkspaceView({
                   <div>
                     <div className="text-[11px] text-[var(--fc-text-tertiary)]">Deployment</div>
                     <div className="font-mono truncate mt-0.5">
-                      {currentProd?.url || `${project.name}.ficraft.app`}
+                      {currentProd?.url || `${project.name}.mywebhost.app`}
                     </div>
                   </div>
                   <div>
@@ -1274,7 +1274,7 @@ export function ProjectWorkspaceView({
                     <div>
                       <h3 className="text-sm font-semibold">Project Name</h3>
                       <p className="text-xs text-[var(--fc-text-secondary)]">
-                        Displayed across Ficraft Console and deployment URLs.
+                        Displayed across MyWebHost Console and deployment URLs.
                       </p>
                     </div>
                     <div className="flex items-center gap-2">
@@ -1299,7 +1299,7 @@ export function ProjectWorkspaceView({
                     <div>
                       <h3 className="text-sm font-semibold">Project ID</h3>
                       <p className="text-xs text-[var(--fc-text-secondary)]">
-                        Identifier for Ficraft CLI and REST API.
+                        Identifier for MyWebHost CLI and REST API.
                       </p>
                     </div>
                     <button
@@ -1317,7 +1317,7 @@ export function ProjectWorkspaceView({
 
                   <div className="p-5 flex flex-wrap items-center justify-between gap-4">
                     <div>
-                      <h3 className="text-sm font-semibold">Ficraft Review Toolbar</h3>
+                      <h3 className="text-sm font-semibold">MyWebHost Review Toolbar</h3>
                       <p className="text-xs text-[var(--fc-text-secondary)]">
                         Configure visual annotations on preview and production URLs.
                       </p>

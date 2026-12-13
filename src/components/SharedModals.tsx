@@ -218,7 +218,7 @@ export function LinkApplicationModal({
       .replace(/[^a-z0-9-_]/g, '-');
     if (!cleanName) return;
 
-    const cleanDomain = domain.trim() || `${cleanName}.ficraft.app`;
+    const cleanDomain = domain.trim() || `${cleanName}.mywebhost.app`;
     const cleanRepo = repo.trim() || `local/${cleanName}`;
     const isVps = runtimeMode === 'VPS Full-Stack Node';
     const nowTime = new Date().toLocaleTimeString([], {
@@ -460,7 +460,7 @@ export function LinkApplicationModal({
               >
                 <option value="vite">Vite + React / Express</option>
                 <option value="nextjs">Next.js</option>
-                <option value="ficraft">Ficraft App</option>
+                <option value="mywebhost">MyWebHost App</option>
                 <option value="edge">Edge Worker</option>
                 <option value="docs">Documentation</option>
               </select>
@@ -567,7 +567,7 @@ export function AskAiSheet({
     let reply = `Your workspace currently has ${projectsCount} application(s) and ${storesCount} storage store(s) stored locally.`;
     if (clean.toLowerCase().includes('storage') || clean.toLowerCase().includes('db')) {
       reply =
-        'Open Storage & DB in the sidebar to create Prisma Postgres, Ficraft Blob, Global Config, or Redis stores, then connect them to any project to auto-inject env variables.';
+        'Open Storage & DB in the sidebar to create Prisma Postgres, MyWebHost Blob, Global Config, or Redis stores, then connect them to any project to auto-inject env variables.';
     } else if (clean.toLowerCase().includes('vps') || clean.toLowerCase().includes('server')) {
       reply =
         'Select VPS Full-Stack Node when creating an application (or in Project Settings -> Build & Runtime) to configure a persistent Node/Express start command.';
@@ -595,7 +595,7 @@ export function AskAiSheet({
               <Sparkles className="w-4 h-4" />
             </div>
             <div>
-              <h3 className="text-sm font-semibold text-[var(--fc-text)]">Ficraft Assistant</h3>
+              <h3 className="text-sm font-semibold text-[var(--fc-text)]">MyWebHost Assistant</h3>
               <p className="text-[11px] text-[var(--fc-text-tertiary)]">
                 Workspace &amp; Runtime Guide
               </p>

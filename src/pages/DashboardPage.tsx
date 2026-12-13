@@ -312,7 +312,7 @@ export function DashboardPage({
                   }}
                   className="w-full flex items-center justify-between px-3 py-2 rounded-xl text-xs text-[var(--fc-text-secondary)] hover:text-[var(--fc-text)] hover:bg-[var(--fc-surface-subtle)] cursor-pointer"
                 >
-                  <span>Ficraft Landing Page</span>
+                  <span>MyWebHost Landing Page</span>
                   <ExternalLink className="w-3 h-3" />
                 </button>
               </div>
@@ -464,7 +464,7 @@ export function DashboardPage({
                   }}
                   className="w-full flex items-center justify-between px-2.5 py-1.5 rounded-xl text-xs hover:bg-[var(--fc-surface-subtle)] cursor-pointer"
                 >
-                  <span>Ficraft Landing Page</span>
+                  <span>MyWebHost Landing Page</span>
                   <ExternalLink className="w-3 h-3 text-[var(--fc-text-tertiary)]" />
                 </button>
                 <button
@@ -1093,7 +1093,7 @@ export function DashboardPage({
               {workspaceTab === 'storage' && (
                 <section className="space-y-4">
                   <div className="flex flex-wrap items-center gap-2">
-                    {(['Prisma Postgres', 'Ficraft Blob', 'Global Config', 'Redis'] as const).map(
+                    {(['Prisma Postgres', 'MyWebHost Blob', 'Global Config', 'Redis'] as const).map(
                       (kind) => (
                         <button
                           key={kind}
@@ -1111,7 +1111,7 @@ export function DashboardPage({
                     <div className="rounded-2xl apple-card p-12 text-center space-y-2">
                       <h2 className="text-base font-semibold">No storage stores provisioned</h2>
                       <p className="text-xs text-[var(--fc-text-secondary)]">
-                        Create a Prisma Postgres, Ficraft Blob, Global Config, or Redis store above to link it to your projects.
+                        Create a Prisma Postgres, MyWebHost Blob, Global Config, or Redis store above to link it to your projects.
                       </p>
                     </div>
                   ) : (

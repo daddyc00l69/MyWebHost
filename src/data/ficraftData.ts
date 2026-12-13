@@ -12,7 +12,7 @@ export const HERO_CAPABILITIES = [
     title: 'Coding Agents',
     subtitle: 'API, CLI & MCP Ready',
     description:
-      'Deploy and manage applications programmatically using Ficraft APIs, CLI commands, and agent tooling.',
+      'Deploy and manage applications programmatically using MyWebHost APIs, CLI commands, and agent tooling.',
     highlights: [
       { label: 'Deployment', value: 'CLI & Git' },
       { label: 'Environment', value: 'Scoped Secrets' },
@@ -90,7 +90,7 @@ export const FOOTER_COLUMNS = [
     heading: 'Storage & Media',
     links: [
       'Prisma Postgres',
-      'Ficraft Blob',
+      'MyWebHost Blob',
       'Global Config',
       'Redis Cache',
       'Image Optimization',
@@ -112,7 +112,7 @@ export const FOOTER_COLUMNS = [
     links: [
       'Applications',
       'Storage & DB',
-      'Usage & Quotas',
+      'Resources',
       'Previews',
       'Link App Hub',
     ],

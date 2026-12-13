@@ -22,9 +22,9 @@ import type {
 } from './types';
 
 const STORAGE_KEYS = {
-  projects: 'ficraft_projects_v1',
-  stores: 'ficraft_stores_v1',
-  notifications: 'ficraft_notifications_v1',
+  projects: 'mywebhost_projects_v1',
+  stores: 'mywebhost_stores_v1',
+  notifications: 'mywebhost_notifications_v1',
 };
 
 function loadStored<T>(key: string, fallback: T): T {
@@ -178,9 +178,9 @@ export function App() {
   }, []);
 
   const handleCopyOnboarding = () => {
-    const cmd = 'npx ficraft@latest onboard';
+    const cmd = 'npx mywebhost@latest onboard';
     navigator.clipboard?.writeText(cmd).catch(() => {});
-    showToast('Copied `npx ficraft@latest onboard` to clipboard');
+    showToast('Copied `npx mywebhost@latest onboard` to clipboard');
   };
 
   const handleAddProject = (newProj: ProjectItem) => {
@@ -267,7 +267,7 @@ export function App() {
     const envVarPreview =
       kind === 'Prisma Postgres'
         ? ['DATABASE_URL', 'POSTGRES_URL']
-        : kind === 'Ficraft Blob'
+        : kind === 'MyWebHost Blob'
           ? ['BLOB_READ_WRITE_TOKEN']
           : kind === 'Redis'
             ? ['REDIS_URL', 'REDIS_TOKEN']
@@ -275,7 +275,7 @@ export function App() {
 
     const newStore: StorageStore = {
       id: `store-${Date.now()}`,
-      name: `ficraft-${slug}-${Date.now().toString(36).slice(-4)}`,
+      name: `mywebhost-${slug}-${Date.now().toString(36).slice(-4)}`,
       kind,
       status: 'Available',
       region: 'iad1',

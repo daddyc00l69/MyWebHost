@@ -1,6 +1,6 @@
-# Ficraft
+# MyWebHost
 
-Ficraft is a cloud platform for deploying, hosting, and managing web applications, APIs, and full-stack services from a unified workspace.
+MyWebHost is a cloud platform for deploying, hosting, and managing web applications, APIs, and full-stack services from a unified workspace.
 
 ## Platform Capabilities
 

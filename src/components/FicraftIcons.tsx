@@ -7,7 +7,7 @@ export function FicraftMark({ className = 'w-5 h-5' }: { className?: string }) {
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       className={className}
-      aria-label="Ficraft"
+      aria-label="MyWebHost"
     >
       <path
         d="M14 2.5L25.5 23.5H17.8L14 16.2L10.2 23.5H2.5L14 2.5Z"
@@ -23,7 +23,7 @@ export function FicraftMark({ className = 'w-5 h-5' }: { className?: string }) {
 
 export function FrameworkBadge({ type }: { type: FrameworkType }) {
   switch (type) {
-    case 'ficraft':
+    case 'mywebhost':
       return (
         <div className="w-8 h-8 rounded-full flex items-center justify-center bg-[var(--fc-text)] text-[var(--fc-bg-pure)] shrink-0">
           <FicraftMark className="w-4 h-4" />
