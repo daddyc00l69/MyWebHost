@@ -1,34 +1,14 @@
 # Ficraft
 
-Ficraft is a cloud application deployment and workspace management platform supporting Edge Serverless, Static CDN, and persistent VPS Full-Stack Node runtimes.
+Ficraft is a cloud platform for deploying, hosting, and managing web applications, APIs, and full-stack services from a unified workspace.
 
-## Features
+## Platform Capabilities
 
-- **Application Deployment & Linking**: Create and register applications with configurable runtime targets (`VPS Full-Stack Node`, `Edge Serverless`, `Static CDN`), framework presets (`Vite`, `Next.js`, `Edge Worker`, `Documentation`), Git repository links, and custom domains.
-- **Deployment Lifecycle**: Trigger manual redeployments, promote preview builds to production, perform instant rollbacks to prior deployments, and filter searchable build logs.
-- **VPS & Runtime Node Management**: Inspect and configure runtime start commands, compute sizing (`Standard`, `Performance`, `VPS Dedicated`), primary region, and status health checks.
-- **Storage & Database Binding**: Provision `Prisma Postgres`, `Ficraft Blob`, `Global Config`, and `Redis` stores, connect or disconnect them per project, and automatically bind environment variable keys (`DATABASE_URL`, `POSTGRES_URL`, `BLOB_READ_WRITE_TOKEN`, `REDIS_URL`, `EDGE_CONFIG`).
-- **Environment Variables & Domains**: Manage scoped `Secret` and `Config` variables across `Production`, `Preview`, and `Development` environments, and bind or disconnect custom domains with TLS configuration.
-- **Image Optimization & Container Registry**: Track image transformation metrics and manage OCI container repositories per project.
-- **Project Configuration & Lifecycle**: Configure build commands, node versions, deployment protection, WAF rules, pause/resume production traffic, or delete projects.
-- **Client-Side Persistence**: Workspace projects, storage stores, and activity logs persist in browser `localStorage` with a reset action.
-
-## Tech Stack
-
-- React 19 + TypeScript
-- Vite
-- Lucide Icons
-
-## Getting Started
-
-```bash
-npm install
-npm run dev
-```
-
-## Scripts
-
-- `npm run dev` — Start the local development server
-- `npm run build` — Run TypeScript type-checking and build the production bundle
-- `npm run lint` — Run oxlint across the codebase
-- `npm run preview` — Preview the production build locally
+- **Multi-Runtime Hosting**: Run static sites, serverless edge functions, and persistent full-stack Node.js VPS workloads.
+- **Application Linking**: Connect repositories, services, and custom endpoints inside a single workspace.
+- **Deployments & Rollbacks**: Trigger deployments, promote preview builds to production, restore previous releases with instant rollbacks, and search build logs.
+- **Storage & Databases**: Provision managed Postgres, object blob storage, global configuration stores, and Redis caches with automatic environment variable injection.
+- **Domains & TLS**: Bind production and preview domains with automated TLS certificate management.
+- **Environment Management**: Store encrypted secrets and configuration values scoped per environment (`Production`, `Preview`, `Development`).
+- **Image Optimization & Container Registry**: Optimize media assets at the edge and manage container image repositories for backend workers.
+- **Observability & Security**: Monitor deployment health, inspect runtime logs, configure deployment protection, and manage firewall rules and project lifecycle controls.
