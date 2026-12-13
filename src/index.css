@@ -1,0 +1,171 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ==========================================================================
+   Ficraft — Authentic Apple SaaS Design System
+   Light-first Alabaster (#F5F5F7) + Pure White elevated surfaces,
+   macOS Sequoia vibrancy sidebars, soft layered shadows, and crisp
+   Apple Blue (#0071E3) accents. Refined Graphite Dark Mode included.
+   ========================================================================== */
+
+:root {
+  --fc-bg: #f5f5f7;
+  --fc-bg-pure: #ffffff;
+  --fc-sidebar: rgba(246, 246, 248, 0.82);
+  --fc-surface: #ffffff;
+  --fc-surface-solid: #ffffff;
+  --fc-surface-hover: #f9f9fb;
+  --fc-surface-subtle: #f5f5f7;
+  --fc-border: rgba(0, 0, 0, 0.065);
+  --fc-border-strong: rgba(0, 0, 0, 0.12);
+  --fc-text: #1d1d1f;
+  --fc-text-secondary: #6e6e73;
+  --fc-text-tertiary: #86868b;
+  --fc-accent: #0071e3;
+  --fc-accent-hover: #0077ed;
+  --fc-accent-soft: rgba(0, 113, 227, 0.09);
+  --fc-green: #1e8e3e;
+  --fc-green-dot: #34c759;
+  --fc-amber: #b25000;
+  --fc-red: #d70015;
+  --fc-pill-bg: #1d1d1f;
+  --fc-pill-text: #ffffff;
+  --fc-shadow-card: 0 1px 2px rgba(0, 0, 0, 0.04), 0 6px 20px -6px rgba(0, 0, 0, 0.05);
+  --fc-shadow-float: 0 20px 50px -12px rgba(0, 0, 0, 0.16), 0 0 0 1px rgba(0, 0, 0, 0.06);
+  color-scheme: light;
+}
+
+.dark {
+  --fc-bg: #0f0f12;
+  --fc-bg-pure: #08080a;
+  --fc-sidebar: rgba(22, 22, 26, 0.84);
+  --fc-surface: #18181c;
+  --fc-surface-solid: #18181c;
+  --fc-surface-hover: #202026;
+  --fc-surface-subtle: #121215;
+  --fc-border: rgba(255, 255, 255, 0.08);
+  --fc-border-strong: rgba(255, 255, 255, 0.15);
+  --fc-text: #f5f5f7;
+  --fc-text-secondary: #a1a1a6;
+  --fc-text-tertiary: #6e6e73;
+  --fc-accent: #0a84ff;
+  --fc-accent-hover: #409cff;
+  --fc-accent-soft: rgba(10, 132, 255, 0.14);
+  --fc-green: #30d158;
+  --fc-green-dot: #30d158;
+  --fc-amber: #ffd60a;
+  --fc-red: #ff453a;
+  --fc-pill-bg: #f5f5f7;
+  --fc-pill-text: #1d1d1f;
+  --fc-shadow-card: 0 1px 0 0 rgba(255, 255, 255, 0.04) inset, 0 8px 24px -10px rgba(0, 0, 0, 0.5);
+  --fc-shadow-float: 0 24px 60px -12px rgba(0, 0, 0, 0.78), 0 0 0 1px rgba(255, 255, 255, 0.1);
+  color-scheme: dark;
+}
+
+@layer base {
+  html {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--fc-bg);
+    color: var(--fc-text);
+    transition: background-color 220ms ease, color 180ms ease;
+  }
+
+  code, pre, kbd, .font-mono {
+    font-family: "SF Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+}
+
+/* Elevated Apple Card */
+.apple-card {
+  background: var(--fc-surface);
+  border: 1px solid var(--fc-border);
+  box-shadow: var(--fc-shadow-card);
+}
+
+/* Translucent Vibrancy Bar / Sidebar */
+.apple-vibrancy {
+  background: var(--fc-sidebar);
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+}
+
+/* Floating Modal / Popover */
+.liquid-glass-float {
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(32px) saturate(180%);
+  -webkit-backdrop-filter: blur(32px) saturate(180%);
+  border: 1px solid var(--fc-border-strong);
+  box-shadow: var(--fc-shadow-float);
+}
+
+.dark .liquid-glass-float {
+  background: rgba(28, 28, 32, 0.96);
+}
+
+/* Keep compatibility alias for SharedModals */
+.liquid-glass {
+  background: var(--fc-surface);
+  border: 1px solid var(--fc-border);
+  box-shadow: var(--fc-shadow-card);
+}
+
+/* Primary Apple Action Button */
+.btn-apple-blue {
+  background: var(--fc-accent);
+  color: #ffffff;
+  transition: background-color 150ms ease, transform 150ms ease;
+}
+
+.btn-apple-blue:hover {
+  background: var(--fc-accent-hover);
+}
+
+.btn-apple-blue:active {
+  transform: scale(0.985);
+}
+
+.btn-liquid-primary {
+  background: var(--fc-pill-bg);
+  color: var(--fc-pill-text);
+  transition: opacity 150ms ease, transform 150ms ease;
+}
+
+.btn-liquid-primary:hover {
+  opacity: 0.88;
+}
+
+.btn-liquid-primary:active {
+  transform: scale(0.985);
+}
+
+/* Clean Scrollbar */
+.apple-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.apple-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.apple-scroll::-webkit-scrollbar-thumb {
+  background: rgba(142, 142, 147, 0.28);
+  border-radius: 999px;
+}
+
+.apple-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(142, 142, 147, 0.48);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
